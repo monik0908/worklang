@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+.auth-container {
+  display: flex;
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+}
+
+.auth-logo {
+  flex: 1;
+  background-color: #00b894;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.auth-logo img {
+  max-width: 100%;
+  height: auto;
+  max-height: 400px;
+}
+
+.auth-form-wrapper {
+  flex: 1;
+  background-color: #f4f9ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.auth-form {
+  background-color: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+}
+
+.auth-form h2 {
+  color: #00b894;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.auth-form input {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 1rem;
+}
+
+.auth-form input:focus {
+  outline: none;
+  border-color: #00b894;
+  box-shadow: 0 0 8px rgba(0, 184, 148, 0.4);
+}
+
+.auth-form button {
+  background-color: #00b894;
+  color: white;
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.auth-form button:hover {
+  background-color: #00806a;
+}
+
+.auth-form p {
+  text-align: center;
+  margin-top: 15px;
+  color: #555;
+  font-size: 0.9rem;
+}
+
+.mensaje {
+  text-align: center;
+  font-weight: 500;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.mensaje.success {
+  color: #2ecc71;
+  background-color: #eafaf1;
+}
+
+.mensaje.error {
+  color: #e74c3c;
+  background-color: #fdecea;
+}
+
+@media (max-width: 768px) {
+  .auth-container {
+    flex-direction: column;
+  }
+
+  .auth-logo {
+    padding: 1rem;
+  }
+
+  .auth-logo img {
+    max-height: 200px;
+  }
+}
+
+.extra-links {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+.extra-links a {
+  color: #00B894;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.extra-links a:hover {
+  text-decoration: underline;
+}

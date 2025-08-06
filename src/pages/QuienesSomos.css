@@ -1,0 +1,51 @@
+.quienes-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  line-height: 1.6;
+}
+
+.quienes-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.quienes-logo {
+  width: 120px;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+h1 {
+  font-size: 2.5rem;
+  color: #2c3e50;
+  margin-bottom: 0;
+}
+
+.quienes-section {
+  margin-bottom: 30px;
+}
+
+.quienes-section h2 {
+  font-size: 1.8rem;
+  color: #2980b9;
+  margin-bottom: 12px;
+  border-bottom: 2px solid #2980b9;
+  padding-bottom: 6px;
+}
+
+.quienes-section p {
+  font-size: 1.1rem;
+  margin-bottom: 12px;
+}
+
+a {
+  color: #2980b9;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}

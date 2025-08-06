@@ -1,0 +1,54 @@
+/* src/pages/Ejercicio.css */
+
+.ejercicio-container {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(234, 233, 209, 0.1);
+  font-family: "Arial", sans-serif;
+  
+
+}
+
+.ejercicio-title {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #00b894;
+  text-align: center;
+}
+
+.ejercicio-content {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+  color: #333;
+}
+
+.ejercicio-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.ejercicio-btn {
+  background-color: #00b894;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.ejercicio-btn:hover {
+  background-color: #019875;
+}
+
+.ejercicio-feedback {
+  margin-top: 1rem;
+  font-weight: bold;
+  text-align: center;
+}

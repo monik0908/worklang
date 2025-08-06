@@ -1,0 +1,89 @@
+.modulo-detalle-container {
+  min-height: 100vh;
+  background: #f0f9f8;
+}
+
+.modulo-content {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.descripcion {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  color: #636e72;
+}
+
+.ruta-card {
+  background: #eae98b7e;
+  border-radius: 1rem;
+  box-shadow: 4 4px 12px rgba(178, 246, 210, 0.1);
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+}
+
+.ruta-card h2 {
+  margin-bottom: 1rem;
+  color: #2d3436;
+}
+
+.ejercicios {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.ejercicio-btn {
+  background-color: #00b894;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.ejercicio-btn:hover {
+  background-color: #019875;
+}
+
+.ruta-card.completed {
+  border-left: 6px solid green;
+  background-color: #e6ffe6;
+  position: relative;
+}
+
+.ruta-card.completed::after {
+  content: "🏆";
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 24px;
+}
+
+.progreso-barra {
+  margin-top: 10px;
+}
+
+.progreso-contenedor {
+  width: 100%;
+  background-color: #ddd;
+  height: 10px;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.progreso {
+  height: 10px;
+  background-color: #4caf50;
+  transition: width 0.5s ease;
+}
+
+.progreso-texto {
+  font-size: 0.9rem;
+  margin-bottom: 4px;
+}
